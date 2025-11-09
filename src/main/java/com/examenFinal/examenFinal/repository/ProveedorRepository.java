@@ -1,4 +1,4 @@
-package com.inventario.repository;
+package com.examenFinal.examenFinal.repository;
 
 import com.examenFinal.examenFinal.entity.Proveedor;
 import org.springframework.data.jpa.repository.JpaRepository;

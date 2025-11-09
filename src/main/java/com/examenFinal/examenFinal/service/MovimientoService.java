@@ -1,6 +1,6 @@
 package com.examenFinal.examenFinal.service;
 
-import com.examenFinal.examenFinal.CrearMovimientoRequest;
+import com.examenFinal.examenFinal.dto.CrearMovimientoRequest;
 import com.examenFinal.examenFinal.dto.MovimientoDTO;
 import com.examenFinal.examenFinal.entity.Bodega;
 import com.examenFinal.examenFinal.entity.Movimiento;
